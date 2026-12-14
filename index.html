@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI and Engineers Poll</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="poll-container">
+    <div class="brand"><span class="brand-icon">✦</span> A question for you</div>
+
+    <section class="poll-card">
+      <div class="eyebrow"><span class="dot"></span> Let’s think together</div>
+      <h1>If AI can build and fix software, why would a company still need engineers?</h1>
+      <p class="intro">There’s a lot to consider. Pick the answer that feels closest to your view.</p>
+
+      <form id="poll-form">
+        <div class="options">
+          <label class="option">
+            <input type="radio" name="vote" value="decide" required>
+            <span>To decide what should be built</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="vote" value="safety">
+            <span>To check whether AI’s work is safe</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="vote" value="problems">
+            <span>To solve problems AI can’t understand</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="vote" value="fewer">
+            <span>The company may need fewer engineers</span>
+          </label>
+        </div>
+        <button type="submit">Submit response</button>
+      </form>
+
+      <div id="success-message" class="success-message" role="status" hidden>
+        ✓ &nbsp;Vote recorded
+      </div>
+    </section>
+
+    <p class="footer">YOUR PERSPECTIVE MATTERS</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
